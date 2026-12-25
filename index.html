@@ -1,68 +1,101 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Todo mundo tem</title>
 <meta name="description" content="Produtos de casa, organização e tecnologia, explicados com calma.">
+<title>Todo mundo tem</title>
 <meta name="theme-color" content="#0F141B">
 <link rel="icon" href="logo.jpg">
-<style>
-*{box-sizing:border-box}
-body{font-family:system-ui,sans-serif;font-size:1.0625rem;background:#0F141B;color:#F5F3EC;max-width:36rem;margin:auto;padding:1rem 1.125rem 2rem;line-height:1.6}
-a{color:#FF7A1A}
-h1{font-size:2rem;line-height:1.2;margin:.5rem 0}
-h2{font-size:1.3rem;line-height:1.3;margin:0 0 .75rem}
-h3{font-size:1.2rem;line-height:1.3;margin:0 0 .25rem}
-p{margin:0 0 .75rem}
-section{margin-top:2.5rem}
-.aviso{border:2px solid #FF7A1A;border-radius:.75rem;padding:.75rem 1rem;margin:0}
-header{text-align:center;padding-top:1.75rem}
-header img{display:block;margin:auto;width:9rem;height:9rem;border-radius:50%}
-.cartao{background:#1B232E;border-radius:1rem;padding:1.25rem}
-.cartao svg{display:block;width:3.5rem;height:3.5rem;margin-bottom:.75rem}
-.botao{display:block;background:#FF7A1A;color:#0F141B;font-weight:700;text-align:center;text-decoration:none;padding:1rem;border-radius:.75rem;margin-top:1rem}
-a:focus-visible{outline:3px solid #F5F3EC;outline-offset:3px}
-ol{margin:0;padding-left:1.5rem}
-li{margin-bottom:.6rem;padding-left:.25rem}
-li::marker{color:#FF7A1A;font-weight:700}
-footer{border-top:1px solid #3A4553;margin-top:2.5rem;padding-top:1.25rem;font-size:1rem;overflow-wrap:anywhere}
-footer a{display:inline-block;padding:.5rem 0}
-</style></head>
+<link rel="stylesheet" href="estilo.css"></head>
 <body>
 <p class="aviso">Publicidade. As páginas de produto deste site têm links de afiliado: posso ganhar comissão pelas compras feitas por eles.</p>
-<header>
-<img src="logo.jpg" alt="" width="144" height="144">
-<h1>Todo mundo tem</h1>
-<p>Oi, que bom ter você aqui!<br>Fique à vontade.</p>
+<header class="barra">
+<div class="dentro">
+<a class="marca" href="index.html"><img src="logo.jpg" alt="" width="40" height="40">Todo mundo tem</a>
+<nav aria-label="Menu">
+<a href="index.html#produtos">Produtos</a>
+<a href="index.html#como-funciona">Como funciona</a>
+<a href="sobre.html">Sobre</a>
+</nav>
+</div>
 </header>
 <main>
-<section>
-<h2>Veja os produtos</h2>
-<div class="cartao">
-<svg viewBox="0 0 48 48" fill="none" stroke="#FF7A1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="7" y="7" width="34" height="8" rx="2"/><path d="M10 15v23a3 3 0 0 0 3 3h22a3 3 0 0 0 3-3V15M10 26h28"/></svg>
+<div class="abertura">
+<img src="logo.jpg" alt="" width="288" height="288">
+<div>
+<p class="ola">Oi, que bom ter você aqui!</p>
+<h1>Coisas úteis para a casa, explicadas com calma.</h1>
+<p>Veja o que cada anúncio informa e decida sem pressa. O preço você confere na loja.</p>
+<a class="botao" href="#produtos">Ver os produtos</a>
+</div>
+</div>
+<section id="produtos">
+<h2>Produtos</h2>
+<div class="cartoes">
+<article class="cartao">
+<figure class="desenho">
+<svg viewBox="0 0 320 206" fill="none" stroke="#FF7A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Desenho de 12 potes quadrados em prateleiras">
+<rect x="38" y="34" width="40" height="24" rx="2" fill="#FF7A1A" fill-opacity=".45" stroke="none"/><path d="M34 16h48v8h-48zM36 24h44v36h-44z"/>
+<rect x="104" y="42" width="40" height="16" rx="2" fill="#F5F3EC" fill-opacity=".45" stroke="none"/><path d="M100 16h48v8h-48zM102 24h44v36h-44z"/>
+<rect x="170" y="30" width="40" height="28" rx="2" fill="#B9793F" fill-opacity=".45" stroke="none"/><path d="M166 16h48v8h-48zM168 24h44v36h-44z"/>
+<rect x="236" y="38" width="40" height="20" rx="2" fill="#FF7A1A" fill-opacity=".45" stroke="none"/><path d="M232 16h48v8h-48zM234 24h44v36h-44z"/>
+<rect x="38" y="104" width="40" height="16" rx="2" fill="#B9793F" fill-opacity=".45" stroke="none"/><path d="M34 78h48v8h-48zM36 86h44v36h-44z"/>
+<rect x="104" y="92" width="40" height="28" rx="2" fill="#FF7A1A" fill-opacity=".45" stroke="none"/><path d="M100 78h48v8h-48zM102 86h44v36h-44z"/>
+<rect x="170" y="100" width="40" height="20" rx="2" fill="#F5F3EC" fill-opacity=".45" stroke="none"/><path d="M166 78h48v8h-48zM168 86h44v36h-44z"/>
+<rect x="236" y="96" width="40" height="24" rx="2" fill="#B9793F" fill-opacity=".45" stroke="none"/><path d="M232 78h48v8h-48zM234 86h44v36h-44z"/>
+<rect x="38" y="154" width="40" height="28" rx="2" fill="#F5F3EC" fill-opacity=".45" stroke="none"/><path d="M34 140h48v8h-48zM36 148h44v36h-44z"/>
+<rect x="104" y="162" width="40" height="20" rx="2" fill="#B9793F" fill-opacity=".45" stroke="none"/><path d="M100 140h48v8h-48zM102 148h44v36h-44z"/>
+<rect x="170" y="158" width="40" height="24" rx="2" fill="#FF7A1A" fill-opacity=".45" stroke="none"/><path d="M166 140h48v8h-48zM168 148h44v36h-44z"/>
+<rect x="236" y="166" width="40" height="16" rx="2" fill="#F5F3EC" fill-opacity=".45" stroke="none"/><path d="M232 140h48v8h-48zM234 148h44v36h-44z"/>
+<path d="M16 62h288" stroke="#F5F3EC"/><path d="M16 124h288" stroke="#F5F3EC"/><path d="M16 186h288" stroke="#F5F3EC"/>
+</svg>
+<figcaption>Desenho ilustrativo, não é foto do produto</figcaption>
+</figure>
+<div class="texto">
+<span class="etiqueta">Cozinha</span>
 <h3>Kit de potes herméticos quadrados</h3>
 <p>São 12 potes para mantimentos.</p>
-<a class="botao" href="kit-de-potes-hermeticos-quadrados.html">Conhecer o kit de potes</a>
+<a class="botao" href="kit-de-potes-hermeticos-quadrados.html">Ver detalhes</a>
+</div>
+</article>
 </div>
 </section>
 <section>
-<h2>Quem somos</h2>
-<p>O Todo mundo tem é um projeto que mostra produtos de casa, organização e tecnologia em vídeos curtos, com texto simples.</p>
-<p>Os produtos não são testados por nós. As informações dos produtos vêm do anúncio de cada um.</p>
+<h2>Antes de comprar, confira na loja</h2>
+<ul class="conferir">
+<li>O preço atual</li>
+<li>O prazo de entrega</li>
+<li>As medidas do produto</li>
+<li>As avaliações de quem comprou</li>
+</ul>
 </section>
-<section>
+<section id="como-funciona">
 <h2>Como funciona</h2>
-<ol>
+<ol class="passos">
 <li>Escolha um produto e abra a página dele.</li>
 <li>Leia com calma o que o anúncio informa.</li>
-<li>Se gostar, o botão da página leva até a loja. Lá você confere o preço atual, o prazo e as avaliações.</li>
+<li>Se gostar, o botão da página leva até a loja. A compra é feita lá.</li>
 </ol>
-<p>A compra é feita na loja. Este site não vende nada e não pede seus dados.</p>
+<p>Este site não vende nada e não pede seus dados. Os produtos não são testados por nós.</p>
 </section>
 </main>
-<footer>
+<footer class="rodape">
+<div class="dentro">
+<div>
+<h2>Navegar</h2>
+<a href="index.html#produtos">Produtos</a>
+<a href="sobre.html">Sobre</a>
+<a href="privacidade.html">Política de privacidade</a>
+</div>
+<div>
+<h2>Contato</h2>
+<p>todomundotem220@gmail.com</p>
+</div>
+<div>
+<h2>Avisos</h2>
 <p>Imagens e vídeos desta página podem ter sido gerados por IA.</p>
-<p><a href="privacidade.html">Política de privacidade</a></p>
-<p>Contato: todomundotem220@gmail.com</p>
+<p>Veja o preço atual no link.</p>
+</div>
+</div>
 </footer>
 </body>
 </html>
